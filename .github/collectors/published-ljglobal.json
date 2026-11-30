@@ -1007,6 +1007,60 @@
       ],
       "imported_at": "2026-11-27T12:33:24.664358Z",
       "content_sha256": "f6cbc80307220744548f5b067e06f7de47daac650ca4fd2561679aed6b81357c"
+    },
+    "4124c90ef27d1d5b16d1942376b457b77b50d926e49aed1b26812d74e1be9e05": {
+      "id": "4124c90ef27d1d5b16d1942376b457b77b50d926e49aed1b26812d74e1be9e05",
+      "source_url": "https://www.ljglobal.cn/how-to-showcase-your-factorys-manufacturing-capabilities-on-your-website/",
+      "title": "外贸企业如何通过官网展示工厂真实生产能力？",
+      "description": "许多海外采购商在评估供应商时，会要求提供厂址、主要设备、生产线、月产能和质检资料。如果你的官网只有一张厂房照片，再配上“行业领先、品质保证”等宣传语，采购商仍然无法判断企业是否具备实际生产能力。外贸企业想要在官网展现工厂的实力，重点不是堆砌形容词，而是把工厂主体、生产线、设备、产能和质检信息整理成真实、具体、",
+      "category": "资讯",
+      "published_at": "2026-11-30T03:27:08Z",
+      "file": "pages/how-to-showcase-your-factorys-manufacturing-capabilities-on-your-website.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/bc874cde2e7c77f8ce3fcd80.webp",
+          "sha256": "bc874cde2e7c77f8ce3fcd80cba7fe248718c6ce6e370cdd2d96d2180e6e907c",
+          "bytes": 114714
+        }
+      ],
+      "imported_at": "2026-11-30T13:51:28.815774Z",
+      "content_sha256": "622e2ada91c6fc5992ffdbb961b612970efabb233b6f9e374e1574f6638a5068"
+    },
+    "3bc962402851297285029cf8f946df4bdb9137478a2cd8bf068f012273dfcde6": {
+      "id": "3bc962402851297285029cf8f946df4bdb9137478a2cd8bf068f012273dfcde6",
+      "source_url": "https://www.ljglobal.cn/how-to-choose-a-wordpress-plugin-development-company-in-hefei/",
+      "title": "合肥WordPress插件开发公司怎么选？这几个方面要注意",
+      "description": "先判断是否真的需要定制插件 并不是所有新增功能都需要从零开发。产品筛选、表单、缓存、多语言等常见需求，通常可以先评估成熟插件是否能够满足；如果涉及企业专属业务流程、复杂数据交互或多个系统对接，再考虑定制开发。 例如，企业需要根据产品参数组合筛选，或将网站询盘自动同步到CRM，如果现有插件无法满足业务规则，可以",
+      "category": "资讯",
+      "published_at": "2026-11-30T02:20:58Z",
+      "file": "pages/how-to-choose-a-wordpress-plugin-development-company-in-hefei.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/b93623e3ba36689deccc9a28.webp",
+          "sha256": "b93623e3ba36689deccc9a284b275dc099194f0215c411d100bf445da7c91dfc",
+          "bytes": 40630
+        }
+      ],
+      "imported_at": "2026-11-30T13:51:28.815774Z",
+      "content_sha256": "62b0a8a1a1b11fd87c9096ff7ddd2b1cae8028a00932335eb73e28247b7e6e6d"
+    },
+    "a840727c6791f3ab2796fa849018f9f478cad08d8fdff6f15c922b7c9ae17d0f": {
+      "id": "a840727c6791f3ab2796fa849018f9f478cad08d8fdff6f15c922b7c9ae17d0f",
+      "source_url": "https://www.ljglobal.cn/google-ads-account-structure-rebuild-or-optimize-your-existing-campaigns/",
+      "title": "Google广告账户结构混乱，应该重新搭建还是逐步调整？",
+      "description": "接手一个运行多年的GoogleAds账户，常会看到系列命名混乱、广告组主题不清、关键词重复分布等问题。有人建议直接新建账户重来，但原账户里还有历史转化数据、搜索词和投放记录，贸然切换可能增加管理和测试成本。遇到这种情况，不必先决定推倒重来。更稳妥的做法是先检查广告系列设置、广告组和关键词分组，再根据账户规模及",
+      "category": "Ads",
+      "published_at": "2026-11-30T01:19:00Z",
+      "file": "pages/google-ads-account-structure-rebuild-or-optimize-your-existing-campaigns.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/36b2db0f1cf761278588c4d2.webp",
+          "sha256": "36b2db0f1cf761278588c4d264e248d745ee68c23cc3de98f995803e38729f9f",
+          "bytes": 170684
+        }
+      ],
+      "imported_at": "2026-11-30T13:51:28.815774Z",
+      "content_sha256": "eedf3ec823c4ad0967414474a99184b9271c4b804f407bb3248e864a108db423"
     }
   }
 }
