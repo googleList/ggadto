@@ -1061,6 +1061,178 @@
       ],
       "imported_at": "2026-11-30T13:51:28.815774Z",
       "content_sha256": "eedf3ec823c4ad0967414474a99184b9271c4b804f407bb3248e864a108db423"
+    },
+    "cd38de8a2745ddd067b99c43234873a500fac64419b34d021f42cf42f24572b0": {
+      "id": "cd38de8a2745ddd067b99c43234873a500fac64419b34d021f42cf42f24572b0",
+      "source_url": "https://www.ljglobal.cn/how-to-research-the-questions-overseas-buyers-ask-for-geo/",
+      "title": "外贸企业做GEO，如何挖掘海外采购商真正会问的问题？",
+      "description": "做GEO选题时，很多企业习惯先让团队列出一批客户可能关注的问题。但这些问题未必来自真实采购需求。相比之下，销售邮件、客户询盘和网站搜索记录，往往更能反映海外买家真正关心什么。AI搜索用户问题挖掘，不能只靠主观想象，而要从客户实际表达、搜索行为和AI平台观察中提炼选题，再将问题落实到官网内容。 从客户原话中寻找",
+      "category": "GEO",
+      "published_at": "2026-12-03T10:00:25Z",
+      "file": "pages/how-to-research-the-questions-overseas-buyers-ask-for-geo.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/985220c6ffcb52f0b8d6d0bb.webp",
+          "sha256": "985220c6ffcb52f0b8d6d0bb63c535fb7909575e54b362ee9a44a60e74e2219b",
+          "bytes": 277600
+        },
+        {
+          "file": "assets/images/imported/ljglobal/2fdb5c7ae52c8f67df1d9567.webp",
+          "sha256": "2fdb5c7ae52c8f67df1d9567c88010f18f9b6dc37aa28e537eca56856b928a40",
+          "bytes": 45622
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "8956acfeb54db2c2f900c8fd24a0ab47179d212291fb0ec5ecc1cbbc39bd80ab"
+    },
+    "4feec81873afe1483e212cc50e36c7adf20629683e597bbd3f941d2b108b4bc0": {
+      "id": "4feec81873afe1483e212cc50e36c7adf20629683e597bbd3f941d2b108b4bc0",
+      "source_url": "https://www.ljglobal.cn/ga4-setup-checklist-5-key-things-businesses-should-check/",
+      "title": "GA4配置怎么做才规范？企业重点检查这5项",
+      "description": "现在大多数建站公司、Google Ads代运营公司都能完成GA4基础安装，但安装统计代码、实时报告出现访问数据，并不代表配置已经完善。当企业想分析海外访客来自哪些国家、哪些产品页带来询盘时，才可能发现网站只采集了基础访问数据，关键业务动作并没有记录。因此，GA4配置不能只停留在代码安装，还要结合企业获客需求，",
+      "category": "Ads",
+      "published_at": "2026-12-03T06:46:35Z",
+      "file": "pages/ga4-setup-checklist-5-key-things-businesses-should-check.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/74c98f994319a19128b3a38b.webp",
+          "sha256": "74c98f994319a19128b3a38b804aa38cbc66f32398b7aa3bdd30bf4ae31270a7",
+          "bytes": 17730
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "c205f2956142bef29a9ba69a7cd1b43ec6e960c73a94d3c523871e5bcf519d29"
+    },
+    "f64f292ebcaa7ebefea245551fa56d775336cd0cb64503049b72d6debdbc7016": {
+      "id": "f64f292ebcaa7ebefea245551fa56d775336cd0cb64503049b72d6debdbc7016",
+      "source_url": "https://www.ljglobal.cn/google-ads-campaign-structure-product-based-vs-market-based-segmentation/",
+      "title": "B2B外贸企业投放Google Ads，广告系列应该按产品还是目标市场划分？",
+      "description": "一批工业产品准备投放德国、东南亚和中东市场，广告账户应该按产品系列划分，还是按国家地区划分？如果德国市场预算较高，东南亚还处于测试阶段，全部放在一个广告系列里就不方便分别控制预算。B2B Google Ads 账户规划，关键不是系列越多越好，而是看哪些差异需要单独管理。那么问题来了，B2B外贸企业投放Goog",
+      "category": "Ads",
+      "published_at": "2026-12-03T01:43:36Z",
+      "file": "pages/google-ads-campaign-structure-product-based-vs-market-based-segmentation.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/2189680838359c6e786563e7.webp",
+          "sha256": "2189680838359c6e786563e7c6d34a198291a9288ef3368836bc39260ae76054",
+          "bytes": 125708
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "7bd0ecb0182128d33a48c80e7d80a4d684cd84eda841e37833a1fd950838b0f3"
+    },
+    "877ade3a47f055c5ea94cb45ffc0c660c5aa967dacbf7f274c1200d98b5d795c": {
+      "id": "877ade3a47f055c5ea94cb45ffc0c660c5aa967dacbf7f274c1200d98b5d795c",
+      "source_url": "https://www.ljglobal.cn/geo-content-strategy-for-export-businesses-aligning-content-with-the-b2b-buying-journey/",
+      "title": "外贸企业如何围绕海外采购决策规划GEO内容？",
+      "description": "内容团队做官网，常按产品目录安排选题，一个型号写一篇，却容易忽略海外采购商在不同阶段的实际需求。有人关注产品应用，有人比较技术参数，也有人评估供应商能力。B2B采购内容规划应围绕海外采购决策，将不同阶段的问题对应到具体页面，既方便采购商获取信息，也让GEO内容策略更有方向。 需求了解：先回答产品能解决什么问题",
+      "category": "GEO",
+      "published_at": "2026-12-02T03:19:19Z",
+      "file": "pages/geo-content-strategy-for-export-businesses-aligning-content-with-the-b2b-buying-journey.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/9eedb2e328f588e2443f9885.webp",
+          "sha256": "9eedb2e328f588e2443f9885aca4a26cf92a319bfaa83565fd6e2f4a982e05c3",
+          "bytes": 148094
+        },
+        {
+          "file": "assets/images/imported/ljglobal/78292c6f83e3578f703f3efa.webp",
+          "sha256": "78292c6f83e3578f703f3efa98a8376c607e71149bd51737b74b4743fe9ec0fd",
+          "bytes": 51154
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "ff7bc7573cdec1cb36873fceb4a6674bf45da611efd71f9322d004785fddf88e"
+    },
+    "1111ea219c9b0128c644f4715c6c7e48b89763a44eaf9e3594da7b1ef748b9c8": {
+      "id": "1111ea219c9b0128c644f4715c6c7e48b89763a44eaf9e3594da7b1ef748b9c8",
+      "source_url": "https://www.ljglobal.cn/how-to-choose-a-wordpress-functionality-development-company-in-hefei-5-key-factors/",
+      "title": "合肥WordPress功能开发公司怎么选？现有网站扩展重点看这5项",
+      "description": "随着企业官网业务不断发展，原有WordPress网站可能已经无法满足库存同步、客户订单查询、询价分派及第三方系统对接等需求。此时，选择一家专业的WordPress功能开发公司，比单纯增加几个网站功能更加重要。对于合肥及安徽地区的企业来说，寻找WordPress二次开发团队时，不仅要关注开发经验，还需要考察AP",
+      "category": "资讯",
+      "published_at": "2026-12-02T02:10:31Z",
+      "file": "pages/how-to-choose-a-wordpress-functionality-development-company-in-hefei-5-key-factors.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/6f48cc9318d863b8024ac9c2.webp",
+          "sha256": "6f48cc9318d863b8024ac9c24615f36f4ca32b84d7e9b21b24af0ec53fa944ed",
+          "bytes": 45078
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "706f6a4bdb17f244594ffa12c6aa17056fce9027330af0c855b9a8ea42d8385a"
+    },
+    "da1d68ff8acd6bd8b4ee7b6f96e3991f67c681285147346811f5ee9cb9e2f82e": {
+      "id": "da1d68ff8acd6bd8b4ee7b6f96e3991f67c681285147346811f5ee9cb9e2f82e",
+      "source_url": "https://www.ljglobal.cn/low-google-search-ad-impressions-check-keywords-or-bids-first/",
+      "title": "Google搜索广告展示量很少，先查关键词还是出价？",
+      "description": "Google广告开了两周，后台展示量只有几百次，点击更是个位数。业务第一反应往往是：是不是关键词出价太低？先别急着提价。展示量低不一定是出价问题，还可能与关键词搜索量、广告状态、地域语言设置和预算有关。实际优化时，建议先确认广告能不能正常获得展示机会，再判断是关键词、预算还是广告排名出了问题。 先确认广告有没",
+      "category": "Ads",
+      "published_at": "2026-12-02T01:06:15Z",
+      "file": "pages/low-google-search-ad-impressions-check-keywords-or-bids-first.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/63bb4b3e158b7e025130895d.webp",
+          "sha256": "63bb4b3e158b7e025130895dc1bc0402eded49b7bc5d4ae856ec9a4ccdd68e66",
+          "bytes": 283044
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "6239a79d58a0ab78a93c0e0d081e5b85afe5f679034d51c088aa1573fe9bea25"
+    },
+    "97e56aa398457f3f318633c65f8eae58a44ba87eee67cf18e69d2b621c7a9b0a": {
+      "id": "97e56aa398457f3f318633c65f8eae58a44ba87eee67cf18e69d2b621c7a9b0a",
+      "source_url": "https://www.ljglobal.cn/how-to-choose-a-wordpress-theme-development-company-in-anhui-5-key-factors/",
+      "title": "安徽WordPress主题开发公司怎么选？重点考察这5项",
+      "description": "买了一套评分很高的WordPress商业主题，首页版式不少，真正发布产品时却发现：参数表、认证信息、资料下载没有合适的位置，想增加字段还得安装多个插件，后台操作越来越复杂。这类问题不一定是主题不好，而是通用主题未必适合企业自己的内容结构。如果准备做WordPress主题定制，安徽有哪些团队可以承接？合肥Wor",
+      "category": "资讯",
+      "published_at": "2026-12-01T10:36:39Z",
+      "file": "pages/how-to-choose-a-wordpress-theme-development-company-in-anhui-5-key-factors.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/079723319bc356b0f647f73d.webp",
+          "sha256": "079723319bc356b0f647f73d2d5832542d56d6e74b03c4e6da2afb34c305e245",
+          "bytes": 97508
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "00a3047659deb9278960f7046256ca443d36f4dd489a5c63e4689833b1cb50c9"
+    },
+    "1721a2dfc6213f62ef1531a3d5a9a0ca9f2c25c0384c318c9141db7d0adefb45": {
+      "id": "1721a2dfc6213f62ef1531a3d5a9a0ca9f2c25c0384c318c9141db7d0adefb45",
+      "source_url": "https://www.ljglobal.cn/google-ads-invalid-clicks-how-to-detect-and-handle-suspicious-traffic/",
+      "title": "Google广告频繁出现无效点击，企业应该如何处理？",
+      "description": "GoogleAds点击量突然上涨，询盘却没有增加，不少企业会怀疑广告遭遇了恶意点击。但点击异常不一定等于无效点击，也可能是关键词、地域或投放网络设置不合理，带来了大量低质量流量。处理这类问题，建议先看GoogleAds后台的无效点击数据，再结合广告设置和网站转化情况排查，不要仅凭点击量或询盘数量下结论。 先区",
+      "category": "Ads",
+      "published_at": "2026-12-01T07:31:26Z",
+      "file": "pages/google-ads-invalid-clicks-how-to-detect-and-handle-suspicious-traffic.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/7f0ed1069161d5c86418f1b7.webp",
+          "sha256": "7f0ed1069161d5c86418f1b708b14e535c096acd087135d29761075bdedc5242",
+          "bytes": 129500
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "43c6e74a572a7c8dbfac39f5041ff64bfdff9f242c7c935b43381efcd784aff1"
+    },
+    "432162355fb0334e53c2ce9cda58699343766ab0e3b6a38435a79e19fe1cfc91": {
+      "id": "432162355fb0334e53c2ce9cda58699343766ab0e3b6a38435a79e19fe1cfc91",
+      "source_url": "https://www.ljglobal.cn/ai-supplier-recommendations-what-do-overseas-buyers-look-for/",
+      "title": "AI搜索供应商推荐：海外采购商通常关注哪些信息？",
+      "description": "海外采购商通过AI大模型寻找供应商时，AI可能会列出几家企业，并简要介绍其产品和业务。但进入推荐名单，不代表采购商就会选择这家企业。接下来，他们还需要核对产品是否符合需求、企业有没有生产能力、质量是否可靠，以及交付和售后能否满足采购计划。因此，企业做官网内容规划，不能只介绍“我们生产什么”，还要围绕采购决策补",
+      "category": "GEO",
+      "published_at": "2026-12-01T01:28:42Z",
+      "file": "pages/ai-supplier-recommendations-what-do-overseas-buyers-look-for.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/19356658b8902cbf01be2b69.webp",
+          "sha256": "19356658b8902cbf01be2b694ce0cdb3f2705a611c4b3a3e5a03e94aed8d56a2",
+          "bytes": 111374
+        }
+      ],
+      "imported_at": "2026-12-04T04:25:58.356392Z",
+      "content_sha256": "df29c02d08d94945348218f2122caa77ca3d0233f3d2181b4e022eb8177409a1"
     }
   }
 }
