@@ -1233,6 +1233,60 @@
       ],
       "imported_at": "2026-12-04T04:25:58.356392Z",
       "content_sha256": "df29c02d08d94945348218f2122caa77ca3d0233f3d2181b4e022eb8177409a1"
+    },
+    "702a7c1600281d1239a8966ee782989f7cb9b439ef6ecd012dd9d73616cb1364": {
+      "id": "702a7c1600281d1239a8966ee782989f7cb9b439ef6ecd012dd9d73616cb1364",
+      "source_url": "https://www.ljglobal.cn/ga4-vs-gtm-how-to-troubleshoot-missing-form-submission-data/",
+      "title": "外贸网站表单提交没有记录，应该检查GA4还是GTM？",
+      "description": "销售反馈昨天收到两封海外询盘，GA4后台却没有表单转化记录。遇到这种情况，先别急着修改GA4设置，问题可能出在表单提交后，GTM没有触发对应事件，也可能是事件已经发出，但GA4没有正常接收。排查时要先弄清两者的分工：GTM负责管理标签和触发条件，GA4负责接收、处理和统计事件。沿着表单提交、事件触发、标签发送",
+      "category": "资讯",
+      "published_at": "2026-12-04T08:51:03Z",
+      "file": "pages/ga4-vs-gtm-how-to-troubleshoot-missing-form-submission-data.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/e4d2d7542eb36978d22f1f01.webp",
+          "sha256": "e4d2d7542eb36978d22f1f01318080f4a7a923fa9f6c766d09988ee8201b1ccd",
+          "bytes": 54572
+        }
+      ],
+      "imported_at": "2026-12-07T13:38:50.763751Z",
+      "content_sha256": "71262b83186a7183b5aba1d7260e5f05a7fdff9a168fbf955effda5abf2afc22"
+    },
+    "81bba5ce308b273f22632da556d25306db278bfafea7d4c4960bf9bb6439f8cb": {
+      "id": "81bba5ce308b273f22632da556d25306db278bfafea7d4c4960bf9bb6439f8cb",
+      "source_url": "https://www.ljglobal.cn/how-b2b-buyers-use-ai-search-differences-by-market-product-and-role/",
+      "title": "海外采购商AI搜索习惯有哪些差异？从市场、产品和采购角色分析",
+      "description": "同样是寻找一款工业泵，有的海外采购商会先问产品参数和适用工况，有的会关注目标市场的认证要求，还有的会直接询问起订量、交期和售后服务。这些问题看起来与国家市场有关，但不能简单归纳为某个国家的采购商都关注什么。海外采购商AI搜索习惯的差异，往往同时受到销售市场、产品类型和采购角色影响。企业做跨市场GEO，应该先了",
+      "category": "GEO",
+      "published_at": "2026-12-04T04:42:01Z",
+      "file": "pages/how-b2b-buyers-use-ai-search-differences-by-market-product-and-role.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/a42899e6bd483b2c7fe198a8.webp",
+          "sha256": "a42899e6bd483b2c7fe198a81000d773e791df4ec3168bb6d03817a310e9de4e",
+          "bytes": 142478
+        }
+      ],
+      "imported_at": "2026-12-07T13:38:50.763751Z",
+      "content_sha256": "71a2d0c1cfa562cde69300b27d4b1459e6c21ab8972ce3138994f9eb646f3eb3"
+    },
+    "a78c2a3243a593bcb67d40ba44417c93c1b462120ba9e33ead0657e1d8ac554f": {
+      "id": "a78c2a3243a593bcb67d40ba44417c93c1b462120ba9e33ead0657e1d8ac554f",
+      "source_url": "https://www.ljglobal.cn/how-to-research-the-questions-overseas-buyers-ask-for-geo-2/",
+      "title": "GA4网站流量突然下降，应该如何判断是真实下滑还是统计异常？",
+      "description": "相信很多运营小伙伴都会遇到这样的问题，周一打开GA4后台的时候，发现会话数比上周少了一半，第一反应就开始怀疑是不是流量掉了。遇到这种情况，先别急着调整SEO或广告，我们可以先看是所有渠道一起少，还是只有自然搜索那一栏少：前者多半是整站或统计整体出了状况，后者更像某个来源变了。GA4流量下降的第一步，是分清真实",
+      "category": "资讯",
+      "published_at": "2026-12-04T01:08:42Z",
+      "file": "pages/how-to-research-the-questions-overseas-buyers-ask-for-geo-2.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/b9e49619e3686ae37aff236a.webp",
+          "sha256": "b9e49619e3686ae37aff236a8f3693a3b3e0072eab2eefb7bb672b8b7168da69",
+          "bytes": 89170
+        }
+      ],
+      "imported_at": "2026-12-07T13:38:50.763751Z",
+      "content_sha256": "7664ab4fff8deb2b2470445c0ce690d4d75c326075fd832125ae0028f2ccfb56"
     }
   }
 }
