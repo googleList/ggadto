@@ -1287,6 +1287,221 @@
       ],
       "imported_at": "2026-12-07T13:38:50.763751Z",
       "content_sha256": "7664ab4fff8deb2b2470445c0ce690d4d75c326075fd832125ae0028f2ccfb56"
+    },
+    "40c91ba11b724f5b6faa44b9aa15947cb3214be1d150670c770829fe5660b41f": {
+      "id": "40c91ba11b724f5b6faa44b9aa15947cb3214be1d150670c770829fe5660b41f",
+      "source_url": "https://www.ljglobal.cn/what-services-does-your-b2b-website-need-after-launch/",
+      "title": "外贸网站建设完成后，还需要哪些运营服务？",
+      "description": "不少外贸企业完成独立站建设后，会遇到一个问题：网站已经上线，接下来还需要做什么？实际运营中，常见的情况是：产品资料没有及时更新，网站出现问题没人巡检，Google搜索没有流量，客户提交表单后也没有及时跟进。这些问题说明，网站上线并不代表运营工作结束。建站主要解决网站结构、页面设计和功能开发，后续还需要通过网站",
+      "category": "SEO",
+      "published_at": "2026-12-10T08:36:14Z",
+      "file": "pages/what-services-does-your-b2b-website-need-after-launch.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/39d4a3b5f2bcb28373643c15.webp",
+          "sha256": "39d4a3b5f2bcb28373643c152f4798d541bcc0aa8dc08d111d71553f967a471a",
+          "bytes": 280340
+        },
+        {
+          "file": "assets/images/imported/ljglobal/cb887271f4b948005ec810b6.webp",
+          "sha256": "cb887271f4b948005ec810b6442b2dbcc3de75056cd60cf874ac2ef07e8c475a",
+          "bytes": 39156
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "a851cc052af1a9775fca4385361791e3d6ff6d4b08052920e42c610706ae8d92"
+    },
+    "aa6ea9215ab01900ff35a52bf4f1800c59dec8fd565ead6b5fce92b37078b31e": {
+      "id": "aa6ea9215ab01900ff35a52bf4f1800c59dec8fd565ead6b5fce92b37078b31e",
+      "source_url": "https://www.ljglobal.cn/how-to-localize-product-content-for-different-international-markets/",
+      "title": "同一款产品面向不同国家市场，官网内容应该如何调整？",
+      "description": "同样一款产品，就那工业泵来举例，英文页与德语页的耐压值不一致，中东市场页面还挂着旧版证书，不同语言版本的起订量也有出入，导致销售反复核对资料。这说明，海外市场内容本地化不只是翻译产品页，还要结合不同市场的采购需求调整内容，同时确保产品型号、参数和认证信息准确一致。那么，同一款产品面向不同国家市场，官网内容应该",
+      "category": "资讯",
+      "published_at": "2026-12-10T06:27:56Z",
+      "file": "pages/how-to-localize-product-content-for-different-international-markets.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/326476ca1e94555ddfb44bb6.webp",
+          "sha256": "326476ca1e94555ddfb44bb6e2d7a00e3f27926feea559ff128e524a5d992ce2",
+          "bytes": 1354506
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "07a45f41d672bfd8ff42f4d5747e62d85ac0429762446f0c83d0df175f4a5f09"
+    },
+    "2132e23eaec052b4d0b8215485688f0ad4cae25c0d291c78b665ab70c3cc1652": {
+      "id": "2132e23eaec052b4d0b8215485688f0ad4cae25c0d291c78b665ab70c3cc1652",
+      "source_url": "https://www.ljglobal.cn/how-to-optimize-your-website-for-ai-search-a-geo-guide-for-export-businesses/",
+      "title": "海外AI搜索优化怎么做？外贸企业官网需要完善哪些内容？",
+      "description": "AI搜索与传统搜索有什么区别？ 传统搜索主要展示相关网页，用户需要自行点击、比较信息；AI 搜索则会根据用户的问题整合相关资料，生成答案，并在部分场景中提供引用来源。 例如，海外采购商询问“有哪些能够提供某项认证、适用于欧盟市场的工业设备供应商”，AI 需要理解的不只是企业名称，还包括产品型号、认证范围、适用",
+      "category": "GEO",
+      "published_at": "2026-12-10T01:23:47Z",
+      "file": "pages/how-to-optimize-your-website-for-ai-search-a-geo-guide-for-export-businesses.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/51db7e4dc2662fea4742d2ca.webp",
+          "sha256": "51db7e4dc2662fea4742d2ca820c23b1e657e27614b3794d1452025cc9b90602",
+          "bytes": 70006
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "ac645cc6ff777a193156dffac4b82b2c23ec80cf7879ff802acff1d93050a858"
+    },
+    "5b81f5eb72ce5bd1d076679c1e3e943957ba2ce7e34e8475184f25f934fd67d6": {
+      "id": "5b81f5eb72ce5bd1d076679c1e3e943957ba2ce7e34e8475184f25f934fd67d6",
+      "source_url": "https://www.ljglobal.cn/what-is-geo-how-export-businesses-can-improve-ai-search-visibility/",
+      "title": "GEO优化是什么？外贸企业如何提升品牌在AI搜索中的可见度？",
+      "description": "海外采购商开始使用 ChatGPT、Gemini、Perplexity 等 AI 工具查找产品和供应商。例如，买家可能会问：“有哪些供应商能够提供符合某项认证要求、适用于欧盟市场的产品？”AI 会根据可获取的信息组织答案，并可能展示相关来源。企业无法直接购买或指定这些回答中的位置，但可以通过优化官网内容和品牌",
+      "category": "GEO",
+      "published_at": "2026-12-09T10:39:17Z",
+      "file": "pages/what-is-geo-how-export-businesses-can-improve-ai-search-visibility.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/45c4e967e50882f55b9e6b2d.webp",
+          "sha256": "45c4e967e50882f55b9e6b2dd83fde828c49eb977aebc6ddb1d24a641cf8b288",
+          "bytes": 24174
+        },
+        {
+          "file": "assets/images/imported/ljglobal/f79e462a5ea0597f8ac851ec.webp",
+          "sha256": "f79e462a5ea0597f8ac851ec2fc5e57a879aeeadccac19ca6a03c573c161e3b0",
+          "bytes": 30746
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "5abb3c3b16159954fad74dcbe8a0707ec14f5f535852eda9e5a6092b68086ab9"
+    },
+    "391302448f412cb51cb5a001f96d0e16554bbae8ebe4b2aa99fd6e8650e9540b": {
+      "id": "391302448f412cb51cb5a001f96d0e16554bbae8ebe4b2aa99fd6e8650e9540b",
+      "source_url": "https://www.ljglobal.cn/how-to-maintain-consistent-brand-information-across-your-website-and-social-media/",
+      "title": "外贸企业官网和海外社媒品牌信息不一致，应该如何统一？",
+      "description": "很多外贸采购商在通过官网了解过你的产品之后，会进一步的搜索企业的社媒平台，比如LinkedIn或Facebook。如果官网介绍自己是工业设备制造商，社媒主页却只写贸易服务；官网使用一套品牌名称，社媒又采用另一套简称，采购商就容易产生疑问：这些渠道介绍的是同一家企业吗？所以外贸企业官网和海外社媒品牌信息不一致时",
+      "category": "资讯",
+      "published_at": "2026-12-09T07:25:00Z",
+      "file": "pages/how-to-maintain-consistent-brand-information-across-your-website-and-social-media.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/57eb851598678ec9e0c61318.webp",
+          "sha256": "57eb851598678ec9e0c61318a0077f7df4e5621a3167451d3374d919ca8201e0",
+          "bytes": 183626
+        },
+        {
+          "file": "assets/images/imported/ljglobal/b8a158e109a9b8c4bb371f58.webp",
+          "sha256": "b8a158e109a9b8c4bb371f58d345630a85dd609cda38143c8805c9dbeffb9eb7",
+          "bytes": 30262
+        },
+        {
+          "file": "assets/images/imported/ljglobal/9875019d8407ae666241add3.webp",
+          "sha256": "9875019d8407ae666241add38bee739591d565ee7a33c45caed9ecfdc224cdf1",
+          "bytes": 24108
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "7a03d2542ac70f3b7ed6022e0a2fdba42b4345bca0654706b4bf1920e65729b6"
+    },
+    "ec5b43fea8ece88803b5b3869c3b50b53580ef57330530b18597d9605f7a2f87": {
+      "id": "ec5b43fea8ece88803b5b3869c3b50b53580ef57330530b18597d9605f7a2f87",
+      "source_url": "https://www.ljglobal.cn/brand-positioning-vs-website-design-what-should-b2b-businesses-do-first/",
+      "title": "B2B外贸企业应该先做品牌定位还是先设计海外官网？",
+      "description": "设计方问首页放什么、导航怎么排，业务方却说“先做出来再填”。等到页面改了几版才发现，真正卡住项目的不是配色，而是企业究竟是制造商还是方案服务商，主要面向哪类采购商。B2B品牌定位并不意味着必须先完成一套厚重的品牌手册，而是要明确目标客户、业务身份和差异化优势。外贸网站设计则是把这些信息转化为页面结构、内容和视",
+      "category": "资讯",
+      "published_at": "2026-12-09T02:20:35Z",
+      "file": "pages/brand-positioning-vs-website-design-what-should-b2b-businesses-do-first.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/4df0339058149613d8e16470.webp",
+          "sha256": "4df0339058149613d8e16470a0b591b9d9abbd53b30057d19407d253621bca58",
+          "bytes": 198940
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "0b7e837fafc848661654855f2e1b4c9ff6a89a6740770afe574a128859d0a18c"
+    },
+    "13baa2c54dfb377548920e34e8f2339f9a5e99f99ee3070cb16bed012a98bfd9": {
+      "id": "13baa2c54dfb377548920e34e8f2339f9a5e99f99ee3070cb16bed012a98bfd9",
+      "source_url": "https://www.ljglobal.cn/multilingual-geo-translation-vs-country-specific-content-strategy/",
+      "title": "多语言GEO内容应该逐篇翻译，还是按国家重新策划？",
+      "description": "外贸企业做多语言GEO，经常会遇到一个问题：英文选型指南翻译成几种语言，术语和参数都核对过了，不同市场的内容表现却不一样。原因可能不在翻译质量，而在于不同市场的采购商关注的问题不同。例如，有的市场更关注产品是否符合当地标准，有的市场则更关注特定工况下的型号选择。即使语言翻译准确，如果内容没有回答当地采购商真正",
+      "category": "GEO",
+      "published_at": "2026-12-08T08:58:10Z",
+      "file": "pages/multilingual-geo-translation-vs-country-specific-content-strategy.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/f8f0dd553a8148ef68af65df.webp",
+          "sha256": "f8f0dd553a8148ef68af65df46f724259e2778a2a42b6d1b8446cb047a7d94cf",
+          "bytes": 167170
+        },
+        {
+          "file": "assets/images/imported/ljglobal/1a76f9119196d6588b924056.webp",
+          "sha256": "1a76f9119196d6588b92405682ced64d741f232b5013a10b6f6c6955f01a8e36",
+          "bytes": 30998
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "effc8b8362778d8005e9df150a3ebd5627b7c9b57d417c737107c2bc0d3dd0a7"
+    },
+    "74972a749b37af0eff07c460ad5ac6d10a58161f2841678cb1637d186768de33": {
+      "id": "74972a749b37af0eff07c460ad5ac6d10a58161f2841678cb1637d186768de33",
+      "source_url": "https://www.ljglobal.cn/how-to-combine-ga4-and-microsoft-clarity-for-better-website-analysis/",
+      "title": "GA4和MicrosoftClarity数据应该如何结合分析？",
+      "description": "外贸网站产品页有流量，却没有多少询盘，单看GA4数据，可能只能发现用户在哪个页面流失，却不清楚具体原因。例如，手机端访客打开产品页后，没有找到询价入口，或者填写表单时遇到问题。这时，可以结合GA4和MicrosoftClarity分析：GA4用来判断流量来源、用户行为和转化情况，Clarity则通过热图和会话",
+      "category": "资讯",
+      "published_at": "2026-12-08T06:45:07Z",
+      "file": "pages/how-to-combine-ga4-and-microsoft-clarity-for-better-website-analysis.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/6b4afbc0da0494e785c5a8d2.webp",
+          "sha256": "6b4afbc0da0494e785c5a8d278bdcb2f791da01817cba3f61e209b42254caf51",
+          "bytes": 141350
+        },
+        {
+          "file": "assets/images/imported/ljglobal/4f59f120f7d08d2cf17500b7.webp",
+          "sha256": "4f59f120f7d08d2cf17500b755078b4c80e5ded73c120335da58052bed9daa06",
+          "bytes": 30248
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "f4a63535909040ae848dcfda32a0959caceb10e4a9a16edab36f8c42abdba278"
+    },
+    "f10150628fe1a0e19d2bd94938078d2d90811c6477f7aa8052c6249e27642b43": {
+      "id": "f10150628fe1a0e19d2bd94938078d2d90811c6477f7aa8052c6249e27642b43",
+      "source_url": "https://www.ljglobal.cn/what-to-include-on-your-b2b-website-beyond-product-information/",
+      "title": "外贸企业只有产品介绍，没有企业实力内容，应该补充什么？",
+      "description": "海外采购商浏览外贸网站时，不只会关注产品型号和技术参数，还会评估供应商是否具备稳定供货、质量控制和售后服务能力。如果官网只有产品介绍，却没有工厂、生产流程、认证资质和合作案例，采购商就很难进一步判断企业实力。外贸网站信任建设的重点，不是简单增加企业宣传页面，而是围绕采购商的疑虑，补充真实、具体、能够核实的信息",
+      "category": "资讯",
+      "published_at": "2026-12-08T01:41:17Z",
+      "file": "pages/what-to-include-on-your-b2b-website-beyond-product-information.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/57eb851598678ec9e0c61318.webp",
+          "sha256": "57eb851598678ec9e0c61318a0077f7df4e5621a3167451d3374d919ca8201e0",
+          "bytes": 183626
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "b1aca6d225ad9f791c1b9d8bb014cb78a68954cbed252032161b677d23fe5e16"
+    },
+    "7b0c9c8cc96462cb24d786b33decbc3454b7807ebe9100419b809c4953bae855": {
+      "id": "7b0c9c8cc96462cb24d786b33decbc3454b7807ebe9100419b809c4953bae855",
+      "source_url": "https://www.ljglobal.cn/how-to-track-lead-sources-on-a-b2b-website-seo-google-ads-and-social-media/",
+      "title": "外贸网站如何区分自然搜索、广告和社媒带来的询盘？",
+      "description": "外贸企业同时开展 Google SEO、Google Ads 和海外社媒推广时，网站可能每天都有访客，但这些流量究竟来自哪个渠道？哪些渠道真正带来了询盘？往往没有清晰的数据记录。例如，一位海外客户先通过 Google 自然搜索访问网站，几天后又点击 LinkedIn 帖子，最终通过官网提交询盘。如果只看表单提",
+      "category": "Ads",
+      "published_at": "2026-12-07T09:29:16Z",
+      "file": "pages/how-to-track-lead-sources-on-a-b2b-website-seo-google-ads-and-social-media.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/bfae8d6f8be7e2350c201dd7.webp",
+          "sha256": "bfae8d6f8be7e2350c201dd7bae06772516d425f4e2b3af3c243a7a12ff0ab63",
+          "bytes": 157458
+        },
+        {
+          "file": "assets/images/imported/ljglobal/b0c788636a26a8fad7d6b071.webp",
+          "sha256": "b0c788636a26a8fad7d6b07142c891e3ac811da2d2d3be002c9ad1c95a973f8b",
+          "bytes": 17138
+        }
+      ],
+      "imported_at": "2026-12-10T18:24:09.959388Z",
+      "content_sha256": "03f402df03d5678f98429fe650f6dd8b06521100f9759d7547474a905ee08832"
     }
   }
 }
