@@ -1502,6 +1502,139 @@
       ],
       "imported_at": "2026-12-10T18:24:09.959388Z",
       "content_sha256": "03f402df03d5678f98429fe650f6dd8b06521100f9759d7547474a905ee08832"
+    },
+    "cf6ed76a4dafd9fbe30e830569904fe81cbd3abff09db4b67cd013e9e62b8968": {
+      "id": "cf6ed76a4dafd9fbe30e830569904fe81cbd3abff09db4b67cd013e9e62b8968",
+      "source_url": "https://www.ljglobal.cn/how-much-does-an-export-website-cost-in-hefei-what-affects-the-price/",
+      "title": "合肥外贸网站建设费用多少？报价差异在哪里？",
+      "description": "网站需求影响整体费用 企业建设外贸网站，首先要明确网站的用途。 如果只是展示企业和产品，页面结构相对简单；如果希望通过网站获取海外询盘，还需要规划产品分类、应用场景、企业实力、询盘入口和内容栏目。 对于B2B制造企业，还可能涉及产品参数展示、技术资料下载、产品筛选和多语言页面等需求。 网站需要实现的业务功能越",
+      "category": "资讯",
+      "published_at": "2026-12-14T05:40:33Z",
+      "file": "pages/how-much-does-an-export-website-cost-in-hefei-what-affects-the-price.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/f4d142e8418abd186d306ab2.webp",
+          "sha256": "f4d142e8418abd186d306ab2c6ca3ebb11684442f81489cd3985026983c0a2df",
+          "bytes": 400278
+        },
+        {
+          "file": "assets/images/imported/ljglobal/9e0b41f3beffc439fed20497.webp",
+          "sha256": "9e0b41f3beffc439fed20497808ae43662da68cd416c7af4545f696ac61bcfc9",
+          "bytes": 25656
+        }
+      ],
+      "imported_at": "2026-12-14T19:28:10.278243Z",
+      "content_sha256": "e9783f394b57881a48e3700700abcf89b255eeea6fb35f33da5e9e6ddcd9b118"
+    },
+    "4b3490afdace64f184127fb7a42b8f1f636d6fc2dab11e8109f0fe3e687dca1d": {
+      "id": "4b3490afdace64f184127fb7a42b8f1f636d6fc2dab11e8109f0fe3e687dca1d",
+      "source_url": "https://www.ljglobal.cn/how-to-choose-a-geo-agency-what-should-export-businesses-look-for/",
+      "title": "GEO优化公司怎么选？外贸企业考察服务商要看哪些能力",
+      "description": "业务理解：能否读懂产品和采购需求 GEO（生成式引擎优化）指通过优化网站内容、结构和品牌信息,让企业在AI搜索回答中更容易被准确理解、提及和引用。它与传统SEO有重叠,例如都依赖网站技术基础和优质内容,但GEO更关注AI回答中的品牌提及、引用来源和信息准确性。 初次沟通时，可以观察服务商是否主动了解目标市场、",
+      "category": "GEO",
+      "published_at": "2026-12-14T03:33:17Z",
+      "file": "pages/how-to-choose-a-geo-agency-what-should-export-businesses-look-for.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/c11d86acebf630282222b1b5.webp",
+          "sha256": "c11d86acebf630282222b1b54ca2813830b6a8fd2eb2f629bd6a55b5503c4d78",
+          "bytes": 27984
+        }
+      ],
+      "imported_at": "2026-12-14T19:28:10.278243Z",
+      "content_sha256": "58d2fd82cf37dabb891b2dde418b729d8d488ea59f95d47a0ae89c395d3d52f3"
+    },
+    "29bacf86339990fb18db56f481d8485bdcecac7ff33fe55e6d622c193abecaa9": {
+      "id": "29bacf86339990fb18db56f481d8485bdcecac7ff33fe55e6d622c193abecaa9",
+      "source_url": "https://www.ljglobal.cn/b2b-website-handover-checklist-what-should-businesses-check/",
+      "title": "合肥外贸网站建设服务商交付网站时，企业应该验收哪些项目？",
+      "description": "外贸网站上线时，页面能正常打开，不代表项目已经完成交付。实际验收中，比较容易遗漏的问题包括：询盘表单没有正常发送、手机端产品图片显示异常、页面SEO设置不完整，以及后台账号无法正常使用。外贸网站验收的重点，是把合同约定的页面、功能和交付资料逐项检查清楚。下面这份外贸网站验收清单，可以作为项目上线前的检查参考。",
+      "category": "资讯",
+      "published_at": "2026-12-14T01:28:18Z",
+      "file": "pages/b2b-website-handover-checklist-what-should-businesses-check.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/f01a9b59e1ed91fd576e260c.webp",
+          "sha256": "f01a9b59e1ed91fd576e260c2455d3924e919b34f5f38d6f2516c3d97bb579b6",
+          "bytes": 121566
+        },
+        {
+          "file": "assets/images/imported/ljglobal/8f860c4090e3775a7ffc5c09.webp",
+          "sha256": "8f860c4090e3775a7ffc5c099d7bb05efc96d67266ff82dfca5fef7c28274650",
+          "bytes": 25058
+        },
+        {
+          "file": "assets/images/imported/ljglobal/d04677099121bf2d9e52b5ea.webp",
+          "sha256": "d04677099121bf2d9e52b5eab967d363a14a21e81e9b8c189b08325dda589ba7",
+          "bytes": 34134
+        }
+      ],
+      "imported_at": "2026-12-14T19:28:10.278243Z",
+      "content_sha256": "85be2f884613ec683372ea0a444de9fed978dcc3513f101a080fe132dd8c8697"
+    },
+    "9498d2e816a3ce1b7c38a6f2149e055791be39b98ffbb93b0e60d1b846751d6d": {
+      "id": "9498d2e816a3ce1b7c38a6f2149e055791be39b98ffbb93b0e60d1b846751d6d",
+      "source_url": "https://www.ljglobal.cn/how-to-choose-a-b2b-branding-agency-in-hefei-what-manufacturers-should-look-for/",
+      "title": "合肥B2B品牌策划公司怎么选？制造业重点看什么？",
+      "description": "对于制造业和工业品企业来说，品牌建设不只是设计Logo、制作宣传册，更重要的是让海外采购商快速了解企业的产品优势、生产能力和合作价值。那么，合肥有哪些擅长制造业和工业品品牌策划的公司？安徽有没有专门做B2B品牌建设的团队？企业选择服务商时，除了视觉设计，还应重点考察行业理解、品牌定位，以及网站与海外传播的衔接",
+      "category": "资讯",
+      "published_at": "2026-12-11T09:27:49Z",
+      "file": "pages/how-to-choose-a-b2b-branding-agency-in-hefei-what-manufacturers-should-look-for.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/1f30d18473811b1dd38229ef.webp",
+          "sha256": "1f30d18473811b1dd38229ef8ec4b54e2bbd1b3df9e42a2f74437679969ebfaf",
+          "bytes": 189286
+        },
+        {
+          "file": "assets/images/imported/ljglobal/cf9088904d39d5c482cba332.webp",
+          "sha256": "cf9088904d39d5c482cba332b3cdb643915308b14baf56db4b2c070f4cd57518",
+          "bytes": 42620
+        }
+      ],
+      "imported_at": "2026-12-14T19:28:10.278243Z",
+      "content_sha256": "62052e4052e733bada38beabbaf95501c96e1cf9fae67f4004c27349ce9d7bd9"
+    },
+    "7206aaf3149b06ed5ab8922927bf18eec2ce9b9b67068effdf67ebdc5b7d3caa": {
+      "id": "7206aaf3149b06ed5ab8922927bf18eec2ce9b9b67068effdf67ebdc5b7d3caa",
+      "source_url": "https://www.ljglobal.cn/how-to-choose-an-international-branding-agency-in-anhui/",
+      "title": "安徽品牌出海策划公司怎么选？企业评估重点有哪些？",
+      "description": "越来越多安徽企业开始拓展海外市场，但产品出口和海外推广并不等于品牌真正出海。企业还需要明确目标市场、海外品牌定位、竞争优势，以及如何通过官网、搜索引擎和社交媒体持续建立品牌认知。那么，安徽有哪些公司可以帮助企业做品牌出海策划？合肥有没有专业的海外品牌策划服务商？选择团队时，不能只看宣传案例，还要判断其是否理解",
+      "category": "资讯",
+      "published_at": "2026-12-11T06:17:35Z",
+      "file": "pages/how-to-choose-an-international-branding-agency-in-anhui.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/5bb05da76a3312514df6ac92.webp",
+          "sha256": "5bb05da76a3312514df6ac92f95cebe4bf5a6f4b233dff55463edf3fbb86a85e",
+          "bytes": 213446
+        },
+        {
+          "file": "assets/images/imported/ljglobal/71c813f6bcd5ccf641e0551f.webp",
+          "sha256": "71c813f6bcd5ccf641e0551fb157768a8d06778765f7e9783226f33dbfba7804",
+          "bytes": 29472
+        }
+      ],
+      "imported_at": "2026-12-14T19:28:10.278243Z",
+      "content_sha256": "61af605ee1ef3752b6310507b9373762db73678f0189f5f9c2ca6155bc91a62b"
+    },
+    "79a3c48478739c129ddf833fdf9e389e35655061c69c761897aec048a5ddf089": {
+      "id": "79a3c48478739c129ddf833fdf9e389e35655061c69c761897aec048a5ddf089",
+      "source_url": "https://www.ljglobal.cn/what-do-geo-services-include-a-complete-optimization-process/",
+      "title": "GEO优化服务具体做什么？从分析到监测的完整流程",
+      "description": "当海外采购商开始通过ChatGPT、DeepSeek等AI工具了解供应商时，企业官网能否被AI识别、品牌信息是否准确、相关页面是否有机会被引用，逐渐成为新的运营关注点。那么，GEO优化服务具体包含哪些工作？对于外贸企业来说，通常需要从现状诊断、问题分析、网站优化、内容建设、品牌信息完善和效果监测几个方面推进。",
+      "category": "GEO",
+      "published_at": "2026-12-11T02:14:25Z",
+      "file": "pages/what-do-geo-services-include-a-complete-optimization-process.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/afe9567072de54f47370475c.webp",
+          "sha256": "afe9567072de54f47370475ca7d7f26db86ea46be051ef4b53678edebeac2654",
+          "bytes": 90086
+        }
+      ],
+      "imported_at": "2026-12-14T19:28:10.278243Z",
+      "content_sha256": "8f8c5ed281a468718dacaf225992677e4cfcbed429e2ccc1e0d47fd7fee46a6f"
     }
   }
 }
