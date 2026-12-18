@@ -1635,6 +1635,183 @@
       ],
       "imported_at": "2026-12-14T19:28:10.278243Z",
       "content_sha256": "8f8c5ed281a468718dacaf225992677e4cfcbed429e2ccc1e0d47fd7fee46a6f"
+    },
+    "0669b22803361add716325b064469cadae1469cad9a0d19e9b69f2978ec1a4c7": {
+      "id": "0669b22803361add716325b064469cadae1469cad9a0d19e9b69f2978ec1a4c7",
+      "source_url": "https://www.ljglobal.cn/google-ads-and-linkedin-for-b2b-does-your-export-business-need-both/",
+      "title": "外贸企业做Google广告，还需要运营LinkedIn吗？",
+      "description": "很多外贸企业会问：已经投了Google广告，询盘也在持续进来，还需要增加LinkedIn运营吗？这要看企业的客户采购路径。Google搜索广告主要承接主动搜索需求，LinkedIn内容运营则可以帮助企业触达目标职业人群、持续展示产品与业务信息，并培育潜在客户。两者不是简单的重复投放，而是可能承担不同的获客任务",
+      "category": "Ads",
+      "published_at": "2026-12-17T09:46:10Z",
+      "file": "pages/google-ads-and-linkedin-for-b2b-does-your-export-business-need-both.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/5d34cc0e445540887ec37165.webp",
+          "sha256": "5d34cc0e445540887ec37165dd4d10b89b4b2941229817e312cffd8abc85ae15",
+          "bytes": 67776
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "cae20fff88d77c91da4c134660ac29ae3fb0ec5e3048057b9a5229b8eaf11321"
+    },
+    "f2d0356752082f1b1a7747c7ae8b24e91986851c02a85c4a0854410d431116bc": {
+      "id": "f2d0356752082f1b1a7747c7ae8b24e91986851c02a85c4a0854410d431116bc",
+      "source_url": "https://www.ljglobal.cn/how-to-evaluate-a-b2b-social-media-marketing-agency-for-export-businesses/",
+      "title": "如何判断海外社媒运营公司是否真正理解B2B业务？",
+      "description": "产品理解：能否讲清产品优势 工业品社媒营销不能只靠产品图片和宣传文案。服务商需要先了解产品用途、技术参数、应用场景、目标市场和企业优势，再决定内容如何呈现。 面谈时，可以让对方针对你的产品提出问题，或者拿一篇实际样稿进行分析，看看是否关注型号、应用条件、认证范围和采购需求，而不是反复使用“品质领先”“专业可靠",
+      "category": "资讯",
+      "published_at": "2026-12-17T06:39:21Z",
+      "file": "pages/how-to-evaluate-a-b2b-social-media-marketing-agency-for-export-businesses.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/fc39b94dfb979dbbbafd9984.webp",
+          "sha256": "fc39b94dfb979dbbbafd9984360df1b7d23687c053036a32c724b23ae41d63e1",
+          "bytes": 119480
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "e8ae6eabe214910efdf52bf55203a3dfd5a40370858cf77fc08ed4ad38493a14"
+    },
+    "e2e0f77d0af4c61742280842469974fb8d67d9d8a137a044be2477cae9e1f911": {
+      "id": "e2e0f77d0af4c61742280842469974fb8d67d9d8a137a044be2477cae9e1f911",
+      "source_url": "https://www.ljglobal.cn/what-is-ai-search-how-it-differs-from-traditional-search-engines/",
+      "title": "AI搜索是什么？它和传统搜索引擎有什么区别？",
+      "description": "AI搜索是什么？从找网页到生成答案 AI搜索通常指利用人工智能理解用户问题，并结合模型已有知识、检索到的信息或其他数据来源，生成回答的搜索方式。 传统搜索一般展示相关网页链接，由用户自行打开、比较和判断；AI搜索则尝试将多个信息点组织成一段相对完整的回答，帮助用户快速了解问题。 例如，用户搜索某类工业设备，传",
+      "category": "GEO",
+      "published_at": "2026-12-17T02:35:34Z",
+      "file": "pages/what-is-ai-search-how-it-differs-from-traditional-search-engines.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/e1ed83a71484894e17679676.webp",
+          "sha256": "e1ed83a71484894e176796765840fbf30af5ca900a530e16e42104e4042fa005",
+          "bytes": 45778
+        },
+        {
+          "file": "assets/images/imported/ljglobal/c0e6a344d92fdc144cd70f83.webp",
+          "sha256": "c0e6a344d92fdc144cd70f83c9d0bf37c15570b0463ca86b7a38bf965bdc3837",
+          "bytes": 40468
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "96080a83295d08165fe266bda3d23b20581c78697f87b4be792a94e7297be0cf"
+    },
+    "870afea9261a28234b866e916e977079c4aaebdb4acf5837d6f6c1d5e4b132df": {
+      "id": "870afea9261a28234b866e916e977079c4aaebdb4acf5837d6f6c1d5e4b132df",
+      "source_url": "https://www.ljglobal.cn/what-information-does-a-social-media-agency-need-from-export-businesses/",
+      "title": "外贸企业找海外社媒代运营，需要提供哪些资料？",
+      "description": "必需资料：先明确企业和产品信息 1.品牌与企业资料 包括公司中英文名称、品牌名称、官网地址、主营业务、成立时间、企业介绍、目标市场，以及现有海外社媒主页。 如果已有品牌Logo、标准色、字体和视觉规范，也应一并提供，方便统一主页形象和后续内容设计。 企业名称、品牌名称和产品介绍应尽量保持统一，避免官网与社媒主",
+      "category": "资讯",
+      "published_at": "2026-12-16T09:07:40Z",
+      "file": "pages/what-information-does-a-social-media-agency-need-from-export-businesses.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/8cdc1352f0838397e63dd238.webp",
+          "sha256": "8cdc1352f0838397e63dd238ebddf070f680c62098674afd7b480105484e3fbd",
+          "bytes": 334986
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "044ff2730d2e2f68c8a171449d103e4a278c9bf9ddadd21c578e718d44adf005"
+    },
+    "bc25492f605130df6b1f66e7f0173dce39ab642b0836035d421cda5c519494ab": {
+      "id": "bc25492f605130df6b1f66e7f0173dce39ab642b0836035d421cda5c519494ab",
+      "source_url": "https://www.ljglobal.cn/google-vs-linkedin-vs-facebook-which-is-best-for-b2b-lead-generation/",
+      "title": "外贸海外获客渠道怎么选？Google、LinkedIn和Facebook对比",
+      "description": "外贸企业做海外推广，经常会纠结：Google、LinkedIn和Facebook，究竟应该先做哪个？这三个渠道的用户使用场景不同，不能只看平台知名度来决定。那么对于想要布局海外推广业务的外贸企业来说，外贸海外获客渠道应该怎么选呢？简单来说，Google更适合承接主动搜索需求，LinkedIn便于触达职业人群和",
+      "category": "SEO",
+      "published_at": "2026-12-16T06:58:13Z",
+      "file": "pages/google-vs-linkedin-vs-facebook-which-is-best-for-b2b-lead-generation.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/cc27d44fcdddc1d951122255.webp",
+          "sha256": "cc27d44fcdddc1d95112225570236300c27f973d599b21de04a578de59cd1eb3",
+          "bytes": 219558
+        },
+        {
+          "file": "assets/images/imported/ljglobal/897ffd7c864ece46a1ccb932.webp",
+          "sha256": "897ffd7c864ece46a1ccb93250bfeef4d2bfaabf0ede96f99045d8e2ff1d33e0",
+          "bytes": 63524
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "ebdd9dba5d21214f0863d83ab98b1c79a469484282a5f2eb98591ffffb4a9f14"
+    },
+    "48434de953cc79b3cbf42aac6893bf7a7c9c01c7c0155df937a59d6513800874": {
+      "id": "48434de953cc79b3cbf42aac6893bf7a7c9c01c7c0155df937a59d6513800874",
+      "source_url": "https://www.ljglobal.cn/geo-management-services-what-to-check-before-signing-a-contract/",
+      "title": "GEO代运营包含哪些工作？外贸企业签约前要确认什么？",
+      "description": "外贸企业委托GEO代运营,最容易出现分歧的不是优化方向,而是双方对服务范围的理解不同。企业以为服务商会负责内容撰写、网站修改和品牌资料整理,服务商却可能只负责方案和优化建议。GEO代运营通常包含六项工作:网站诊断、问题与内容规划、内容策划与官网优化、技术与语义结构优化、品牌信息与外部信源建设、AI可见度监测。",
+      "category": "GEO",
+      "published_at": "2026-12-16T01:55:11Z",
+      "file": "pages/geo-management-services-what-to-check-before-signing-a-contract.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/8682d1924eb151dbec4d762b.webp",
+          "sha256": "8682d1924eb151dbec4d762b433ac9bd553c757e19d78e56130773dc7ba26f67",
+          "bytes": 137976
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "ec9dfd90033100aeaaaa020b4b3308c8adbf9b9dd16cb7223a485893773cc0a1"
+    },
+    "b6b27d8c5c4504ac1aff11f6c4bbf55df5b8e29675ce6e6d175452c36e52f831": {
+      "id": "b6b27d8c5c4504ac1aff11f6c4bbf55df5b8e29675ce6e6d175452c36e52f831",
+      "source_url": "https://www.ljglobal.cn/what-should-a-manufacturing-website-include-key-content-for-b2b-buyers/",
+      "title": "工业制造企业做英文官网，应该重点展示哪些内容？",
+      "description": "企业介绍：说明企业是谁 企业介绍页面首先要讲清楚企业身份，包括公司英文名称、成立时间、主营产品、业务范围和主要服务市场。 如果是自有工厂，可以展示厂区、生产车间和设备照片；如果采用合作工厂或委外生产模式，则应如实说明生产组织方式，避免将合作产能描述为自有工厂。 企业介绍不必堆砌“行业领先”“品质卓越”等宣传词",
+      "category": "资讯",
+      "published_at": "2026-12-15T06:34:20Z",
+      "file": "pages/what-should-a-manufacturing-website-include-key-content-for-b2b-buyers.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/562fad218caecce6a2626c5d.jpg",
+          "sha256": "562fad218caecce6a2626c5dd2ca3526d539fa75b2215ec0e255fa42dd59f63c",
+          "bytes": 150493
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "d33cff96372afa286efea20d0ad9e92731bcca6ddcd47afbf9527e8b780da031"
+    },
+    "98f8b7aadb504e82c36fa07ae2d3ad4e6c13956910d6afc4a5cac763ff220420": {
+      "id": "98f8b7aadb504e82c36fa07ae2d3ad4e6c13956910d6afc4a5cac763ff220420",
+      "source_url": "https://www.ljglobal.cn/google-ads-management-costs-ad-spend-vs-agency-fees-explained/",
+      "title": "Google广告代运营费用怎么算？广告预算和服务费有什么区别？",
+      "description": "广告预算：用于支付媒体消耗 广告预算是企业投放Google Ads时用于支付媒体消耗的资金，具体费用根据广告系列的计费规则产生。 预算安排通常与目标市场、关键词竞争程度、投放范围和预期获客需求有关。企业需要根据自身营销目标制定预算，并结合实际投放数据持续调整。 广告预算不等于服务费 广告预算用于广告投放，账户",
+      "category": "Ads",
+      "published_at": "2026-12-15T04:20:04Z",
+      "file": "pages/google-ads-management-costs-ad-spend-vs-agency-fees-explained.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/251c9586da593c88cd63ba01.webp",
+          "sha256": "251c9586da593c88cd63ba011e7896fc6c49d67235c2ce749faf66a5777aa0c2",
+          "bytes": 54068
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "1c7c3c4a556e62582c89905335c659ff8644d013e606997eeb2a54c04813b815"
+    },
+    "f888640dc0a1721cd3986335d3696f92be3b97f1a1be563a220dec5007d643ac": {
+      "id": "f888640dc0a1721cd3986335d3696f92be3b97f1a1be563a220dec5007d643ac",
+      "source_url": "https://www.ljglobal.cn/how-much-does-geo-cost-key-pricing-factors-for-export-businesses/",
+      "title": "GEO优化多少钱？影响外贸企业服务预算的几个因素",
+      "description": "网站诊断：需要排查多少问题 GEO项目通常需要先了解企业官网的现状，包括页面结构、内容完整度、品牌信息和AI搜索中的可见情况。 如果网站已经有较完整的产品资料和清晰的页面结构，诊断工作可能相对集中；如果存在多语言页面、产品信息缺失、内容重复或技术问题，就需要投入更多时间进行排查。 这部分费用主要与网站规模、页",
+      "category": "GEO",
+      "published_at": "2026-12-15T02:18:37Z",
+      "file": "pages/how-much-does-geo-cost-key-pricing-factors-for-export-businesses.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/81497ea06607833e22eb9d08.webp",
+          "sha256": "81497ea06607833e22eb9d080123752d850f021a4c28fce6a4ac623c1f87d1fd",
+          "bytes": 149244
+        },
+        {
+          "file": "assets/images/imported/ljglobal/009a6288fe7671b7692d54cb.webp",
+          "sha256": "009a6288fe7671b7692d54cbeb10481aca7f777101eef86d1ef66823cbd799da",
+          "bytes": 29326
+        }
+      ],
+      "imported_at": "2026-12-18T09:44:02.844933Z",
+      "content_sha256": "d3c7040398c44aadee1c8f731624faa6aa90f7893ee7b475e113f76079383ac3"
     }
   }
 }
