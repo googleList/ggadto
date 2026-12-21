@@ -1812,6 +1812,83 @@
       ],
       "imported_at": "2026-12-18T09:44:02.844933Z",
       "content_sha256": "d3c7040398c44aadee1c8f731624faa6aa90f7893ee7b475e113f76079383ac3"
+    },
+    "90ecee5161b6b4b386d0d330ccbde9ac569c26623a6f26a02cf12ab9d0746bb4": {
+      "id": "90ecee5161b6b4b386d0d330ccbde9ac569c26623a6f26a02cf12ab9d0746bb4",
+      "source_url": "https://www.ljglobal.cn/what-is-ai-search-marketing-how-export-businesses-can-improve-brand-visibility/",
+      "title": "AI搜索营销是什么？外贸企业如何布局新的品牌曝光渠道？",
+      "description": "过去，海外采购商通常通过Google搜索产品关键词，再进入供应商官网了解产品和企业实力。现在，部分用户开始直接向AI提问，让它整理供应商信息、比较产品参数或提供采购建议。这意味着企业的品牌曝光不再只看搜索结果中的排名和点击，也需要关注品牌能否被 AI 理解、提及和引用。AI搜索营销并不是简单增加一个流量渠道，",
+      "category": "GEO",
+      "published_at": "2026-12-21T06:40:07Z",
+      "file": "pages/what-is-ai-search-marketing-how-export-businesses-can-improve-brand-visibility.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/78121c6920023d82d170d7bb.webp",
+          "sha256": "78121c6920023d82d170d7bb9db3e86fea1f9dcaeab51dcf83bfbefc846b8a50",
+          "bytes": 122872
+        }
+      ],
+      "imported_at": "2026-12-21T10:44:21.474851Z",
+      "content_sha256": "af6c766077e847172c9f3917a7a4ade26ee6e22cbb7e29693eee7f80c059b5e4"
+    },
+    "8ae16f30dbf8e9c4fcdf9a0128d5f9a8a7284266e3910373083cccf2caf32dea": {
+      "id": "8ae16f30dbf8e9c4fcdf9a0128d5f9a8a7284266e3910373083cccf2caf32dea",
+      "source_url": "https://www.ljglobal.cn/who-is-responsible-for-website-maintenance-after-development/",
+      "title": "外贸网站建设完成后，后期维护应该由谁负责？",
+      "description": "外贸网站上线后，企业经常会遇到一个问题：建站公司负责网站维护吗？产品参数需要更新找谁？服务器到期、网站功能异常，又应该联系谁？很多企业在建站时只关注设计、功能和上线时间，却没有提前明确后期维护的责任边界。等到网站需要更新或出现问题时，才发现建站售后、日常运营和服务器管理并不是同一项服务。外贸网站维护不能简单理",
+      "category": "资讯",
+      "published_at": "2026-12-21T03:32:11Z",
+      "file": "pages/who-is-responsible-for-website-maintenance-after-development.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/097b53ddda38523e79c8c94a.webp",
+          "sha256": "097b53ddda38523e79c8c94a619d61f55aa7e64a56c64751ee4f427412c1e44e",
+          "bytes": 522938
+        }
+      ],
+      "imported_at": "2026-12-21T10:44:21.474851Z",
+      "content_sha256": "5f6af1713ba1ab2b2bc7b19d6d06454b2118211c0644f578940a1670c37b4e55"
+    },
+    "5388c5707381d09d3ae903222dd0eaf5e112ce578ec2952f7ee81a73d9411c19": {
+      "id": "5388c5707381d09d3ae903222dd0eaf5e112ce578ec2952f7ee81a73d9411c19",
+      "source_url": "https://www.ljglobal.cn/overseas-social-media-management-costs-what-should-businesses-check-in-a-quote/",
+      "title": "海外社媒代运营费用包含哪些项目？企业如何核对报价？",
+      "description": "很多想做海外社媒的外贸企业，在面对服务商报价时，总会遇到这些问题。两家服务商都报“海外社媒代运营”，一份看起来项目少，一份列得比较全面，企业拿到报价后，往往先比较总价。但实际核对时会发现，差异可能来自账号数量、内容产出、互动维护、广告管理和制作范围。那么海外社媒代运营费用包含哪些项目？海外社媒代运营报价不能只",
+      "category": "资讯",
+      "published_at": "2026-12-21T02:28:31Z",
+      "file": "pages/overseas-social-media-management-costs-what-should-businesses-check-in-a-quote.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/be8e22df4f5817daa986f1ad.webp",
+          "sha256": "be8e22df4f5817daa986f1adc6e1dd5a17c138f69f5565428e333ced4e33a133",
+          "bytes": 331474
+        }
+      ],
+      "imported_at": "2026-12-21T10:44:21.474851Z",
+      "content_sha256": "e0fed9b90a393d83732d254d6e05b93dd2de335a3b064d99bca6b012f3ff570f"
+    },
+    "894c1fe4a3df1f63267dfb22174185a9d0b776854a043da2a62c70f47345433a": {
+      "id": "894c1fe4a3df1f63267dfb22174185a9d0b776854a043da2a62c70f47345433a",
+      "source_url": "https://www.ljglobal.cn/what-are-the-most-popular-ai-search-engines-which-platforms-should-export-businesses-focus-on/",
+      "title": "常见AI搜索引擎有哪些？外贸企业应该重点关注哪些平台？",
+      "description": "海外客户获取信息的方式正在变化。过去，采购商习惯通过 Google 搜索产品关键词，再逐个查看供应商网站；现在，也有人开始直接向 AI 提问，让它整理产品信息、比较供应商或寻找解决方案。那么，常见的 AI 搜索引擎有哪些？ChatGPT、Gemini 和 Perplexity 有什么区别？外贸企业做 GEO，",
+      "category": "GEO",
+      "published_at": "2026-12-18T09:57:13Z",
+      "file": "pages/what-are-the-most-popular-ai-search-engines-which-platforms-should-export-businesses-focus-on.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/6a4fa82ee3d8c9bfc224e61a.webp",
+          "sha256": "6a4fa82ee3d8c9bfc224e61a8882e22d7ac617abc2a0b838e7606e29d13727e6",
+          "bytes": 259768
+        },
+        {
+          "file": "assets/images/imported/ljglobal/ef31330cd47c8f7d4b294982.webp",
+          "sha256": "ef31330cd47c8f7d4b294982907b7a9c425d388350eeb2f780624295b46265ff",
+          "bytes": 80768
+        }
+      ],
+      "imported_at": "2026-12-21T10:44:21.474851Z",
+      "content_sha256": "3a6aafa37f4d662fcff31cd0377e61a0548f31fe076f5cfd3cd794c22462c3b4"
     }
   }
 }
