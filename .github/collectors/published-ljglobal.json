@@ -1889,6 +1889,191 @@
       ],
       "imported_at": "2026-12-21T10:44:21.474851Z",
       "content_sha256": "3a6aafa37f4d662fcff31cd0377e61a0548f31fe076f5cfd3cd794c22462c3b4"
+    },
+    "d2199ede2ee0b66668d3481729dd2e2a1e84bf30d6374ec47ad750e9d1bd3dae": {
+      "id": "d2199ede2ee0b66668d3481729dd2e2a1e84bf30d6374ec47ad750e9d1bd3dae",
+      "source_url": "https://www.ljglobal.cn/ai-optimization-for-b2b-websites-how-to-help-search-engines-and-ai-understand-your-business/",
+      "title": "外贸独立站AI优化：如何让搜索引擎和AI理解企业信息？",
+      "description": "做外贸独立站优化时，不能只看Google关键词排名，也不能为了AI搜索单独搭一套内容。SEO与GEO有共同基础：网站能正常访问，页面主题清楚，产品与企业信息准确完整。区别在于，SEO关注网页在搜索结果中的可见度和访问表现，GEO进一步关注品牌及内容能否在AI回答中被正确理解、提及和引用。实际优化可以从技术基础",
+      "category": "GEO",
+      "published_at": "2026-12-25T07:13:50Z",
+      "file": "pages/ai-optimization-for-b2b-websites-how-to-help-search-engines-and-ai-understand-your-business.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/1ff993a921885d5f1ddd5a81.webp",
+          "sha256": "1ff993a921885d5f1ddd5a81dfe1c97281f383b93a303d1489325cc14bfa0424",
+          "bytes": 812374
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "7d5e08792b379e8e2a4ded427ba5a118f258b88d62fc07755212cbca5c4dce57"
+    },
+    "65a8aab9e3de0674462e01f7ecd3aeb2e17af4eb9d1314dc815797e88141a762": {
+      "id": "65a8aab9e3de0674462e01f7ecd3aeb2e17af4eb9d1314dc815797e88141a762",
+      "source_url": "https://www.ljglobal.cn/medical-device-website-design-how-to-present-intended-use-and-regulatory-information/",
+      "title": "医疗器械外贸网站建设：如何展示产品用途与合规信息？",
+      "description": "医疗器械采购通常需要先确认产品用途、适用市场和相关文件，再评估型号、参数及采购条件。医疗器械外贸网站建设不只是展示产品图片，还要把用途、技术规格、认证资料和企业能力规划到清晰的页面，方便海外采购商查阅和核对。 产品分类与用途：先说明设备适用于什么 网站可按产品类别或应用场景建立目录，例如监护、影像、手术器械和",
+      "category": "资讯",
+      "published_at": "2026-12-25T03:08:27Z",
+      "file": "pages/medical-device-website-design-how-to-present-intended-use-and-regulatory-information.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/b92abddbb6bbc55240734517.webp",
+          "sha256": "b92abddbb6bbc55240734517e3b27fd1e6151e5b479d9734dc7d96e1cae7cdb9",
+          "bytes": 186318
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "130a7a97533ec8ad814864572651ec7461bf6a708cc82c92eb45fc08b11b59dd"
+    },
+    "15b3e8f9365041c3f74d07c1f8f1ab71ecc94fe1a2596133e3e1d3e16e18bced": {
+      "id": "15b3e8f9365041c3f74d07c1f8f1ab71ecc94fe1a2596133e3e1d3e16e18bced",
+      "source_url": "https://www.ljglobal.cn/packaging-industry-website-design-what-should-an-export-website-include/",
+      "title": "包装行业外贸网站建设：官网应该展示哪些内容？",
+      "description": "做包装行业外贸网站建设时，常见的问题是产品图片不少，却很难让采购商快速判断企业能否满足自己的需求。包装产品往往不是标准现货。买家需要确认材料、尺寸、结构、印刷工艺、使用场景和定制范围，才能进一步询价。因此，包装企业官网不应只展示盒型和袋型，更要把产品规格、生产能力和采购流程说明白。 产品分类：先分清包装制品与",
+      "category": "资讯",
+      "published_at": "2026-12-25T01:03:15Z",
+      "file": "pages/packaging-industry-website-design-what-should-an-export-website-include.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/b541a6b134d23b907d054c5d.webp",
+          "sha256": "b541a6b134d23b907d054c5de3078fa6110e9d371bdf250ba55de5cefcfb8bac",
+          "bytes": 966004
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "74a92670c92929db10e87a9f32883c07248a3b726539f912c05d167bce90c36b"
+    },
+    "36d3a5be4d6217457a356ec303a283a34d2868a5b4d6da3e4a9b402144c71518": {
+      "id": "36d3a5be4d6217457a356ec303a283a34d2868a5b4d6da3e4a9b402144c71518",
+      "source_url": "https://www.ljglobal.cn/automotive-parts-website-design-how-to-structure-product-catalogs-and-fitment-data/",
+      "title": "汽车零部件外贸建站：产品目录和适配信息如何规划？",
+      "description": "汽车零部件采购往往从一个OE编号、车型年款或零件名称开始。海外采购商需要确认产品是否适配、规格是否一致，以及供应商能否满足批量采购要求。那么问题来了，汽车零部件外贸建站，它的产品目录和适配信息到底应该如何规划呢？简单来说，汽车零部件外贸建站的重点，是把产品编号、适配关系和采购信息规划成清晰、可查询的页面，减少",
+      "category": "资讯",
+      "published_at": "2026-12-24T08:27:38Z",
+      "file": "pages/automotive-parts-website-design-how-to-structure-product-catalogs-and-fitment-data.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/f0f3b8b6d2074c1099e8a314.webp",
+          "sha256": "f0f3b8b6d2074c1099e8a3142f5854c566d17bac7d330b30c8b2c758ae58544f",
+          "bytes": 179698
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "8a402569398b56661ee6f54de244fc14049302e740bb20e74e5fa779f5459333"
+    },
+    "262e626f96ab7d1166f48f489c3ca174e18892ad2b8c46ddc43b9390b10f9936": {
+      "id": "262e626f96ab7d1166f48f489c3ca174e18892ad2b8c46ddc43b9390b10f9936",
+      "source_url": "https://www.ljglobal.cn/what-should-a-machinery-export-website-include/",
+      "title": "机械设备外贸网站建设：官网应该展示哪些内容？",
+      "description": "很多外贸行业想要建站，但是又不确定官网应该展示哪些内容，才更能吸引外贸客户，尤其是机械设备行业，因为机械设备机械设备不是看一张产品图就能下单的商品。海外采购商需要确认型号、技术参数、设备是否适配现有产线，以及安装和售后如何安排。所以，机械设备行业对于外贸网站建设，官网应该展示哪些内容呢？简单来说，机械设备外贸",
+      "category": "资讯",
+      "published_at": "2026-12-24T06:17:07Z",
+      "file": "pages/what-should-a-machinery-export-website-include.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/1bc8cea1ec07a25211161282.webp",
+          "sha256": "1bc8cea1ec07a2521116128232a109c24d2f53e4c68fb6384b40f1ff8204b9ec",
+          "bytes": 89544
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "c70cfd891601b4c70f71d549303fececab1cb7c30a245210bdc74bf50b053ffd"
+    },
+    "76b666ac4ac0d5e3648812ff4223da65ff20c036661b3c68824abffe9c8893e0": {
+      "id": "76b666ac4ac0d5e3648812ff4223da65ff20c036661b3c68824abffe9c8893e0",
+      "source_url": "https://www.ljglobal.cn/how-can-export-businesses-use-ai-search-to-reach-overseas-customers/",
+      "title": "外贸企业如何借助AI搜索拓展海外客户？",
+      "description": "由于AI大模型的普及，越来越多的海外采购商开始尝试向AI询问供应商，例如哪些中国制造商能生产某类产品、满足特定工况或认证要求。那么针对这种情况，外贸企业应该如何借助AI搜索来拓展海外客户呢？简单来说，外贸AI获客需要关注的，不只是品牌有没有出现在答案中，还要看采购商能否找到企业资料、核实产品能力，并进一步进入",
+      "category": "GEO",
+      "published_at": "2026-12-24T02:13:38Z",
+      "file": "pages/how-can-export-businesses-use-ai-search-to-reach-overseas-customers.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/c03dd0d982c0d3168f6b2be7.webp",
+          "sha256": "c03dd0d982c0d3168f6b2be78b2e00743213340e2d95e98a0ea173927d7c952d",
+          "bytes": 378270
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "a1a189a59707a7e1777431f03095cc0a148907c4418b6018d44b451f47ddc8f9"
+    },
+    "a7689c9b89295b0762dc0a05874017fa71293e7eeb0bb40ac4f327a1c8e9360f": {
+      "id": "a7689c9b89295b0762dc0a05874017fa71293e7eeb0bb40ac4f327a1c8e9360f",
+      "source_url": "https://www.ljglobal.cn/should-you-keep-existing-urls-when-redesigning-an-export-business-website/",
+      "title": "外贸网站改版应该保留原来的URL吗？",
+      "description": "众所周知，外贸网站改版方案一摆出来，最先讨论的常是地址：新站目录更整齐，原来的产品页要不要一起换？简单来说，不是全部保留，也不是全部调整。外贸网站改版URL，首先要看旧页面是否仍有搜索流量、外部链接或客户访问，再判断新页面能否承接。如果只是更新设计和功能，通常没必要为了目录整齐而批量更换URL；确实需要调整时",
+      "category": "资讯",
+      "published_at": "2026-12-23T10:21:54Z",
+      "file": "pages/should-you-keep-existing-urls-when-redesigning-an-export-business-website.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/c54460d1f3769db98e5571ab.webp",
+          "sha256": "c54460d1f3769db98e5571ab4023f558abf2525ba9f8153991961fa5d281bec5",
+          "bytes": 47730
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "ed34cd9c973fa69efadb66dabae20aa2ee9d23feeeff41a953fa451fde4c60f7"
+    },
+    "7ab0765b241951ea7a86cd8f5e593d868a3ac45898a077347b879ade8a984a07": {
+      "id": "7ab0765b241951ea7a86cd8f5e593d868a3ac45898a077347b879ade8a984a07",
+      "source_url": "https://www.ljglobal.cn/how-to-structure-product-categories-on-an-export-business-website/",
+      "title": "外贸网站产品页面应该如何规划分类结构？",
+      "description": "产品型号多、应用场景又杂，官网容易变成一扇拉不开的抽屉：导航塞满型号，买家点了几层还找不到对应产品。那么，外贸网站产品页面应该如何规划分类结构呢？简单来说，外贸网站产品分类，不能只按企业内部的产品清单排菜单，而要从海外采购商的查找习惯出发：先看产品类型，再了解系列和型号，同时提供应用场景入口，让不同需求的访客",
+      "category": "资讯",
+      "published_at": "2026-12-23T06:02:45Z",
+      "file": "pages/how-to-structure-product-categories-on-an-export-business-website.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/9ea25c77e84a41737d3ffbc2.webp",
+          "sha256": "9ea25c77e84a41737d3ffbc278d7a5c2dd63705fee82683e453078dee9bed160",
+          "bytes": 120416
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "b6f3cb13490a6240fd7e22ebe2047dce99791a9f12be78cc541f84c093ca66a1"
+    },
+    "3397a82f883d84c3911bc133dfeb5f6cba0d48779e868d525e15a2edd6dc14bf": {
+      "id": "3397a82f883d84c3911bc133dfeb5f6cba0d48779e868d525e15a2edd6dc14bf",
+      "source_url": "https://www.ljglobal.cn/what-website-content-should-export-businesses-prioritize-for-geo/",
+      "title": "外贸企业做GEO优化，官网应该优先补充哪些内容？",
+      "description": "海外采购商向AI询问供应商时，可能会直接提出具体要求：哪些中国制造商能生产某类产品？有没有符合目标市场要求的认证？工厂是否具备相应的生产能力？如果官网只介绍产品名称和企业简介，却缺少参数、生产流程、质量管理和交付条件，采购商就很难通过网站判断企业是否符合要求。外贸GEO优化补充内容，不是简单增加文章数量，而是",
+      "category": "GEO",
+      "published_at": "2026-12-23T02:57:26Z",
+      "file": "pages/what-website-content-should-export-businesses-prioritize-for-geo.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/7448fab12c8336ecd750eb0c.webp",
+          "sha256": "7448fab12c8336ecd750eb0ce0bf7644f57f4cdb0af7025fd77250b1ecbf3fa9",
+          "bytes": 156380
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "45705dcd64025465b292c44d121060f19c18f2c2b29cccaa422629cbb4d46579"
+    },
+    "df0cccef061b4f50eeea3264d50e3836dfc88c33e24cfcf180c8954c3f78974f": {
+      "id": "df0cccef061b4f50eeea3264d50e3836dfc88c33e24cfcf180c8954c3f78974f",
+      "source_url": "https://www.ljglobal.cn/website-slow-overseas-should-you-hire-a-web-development-or-seo-company/",
+      "title": "外贸网站在海外打开慢，应该找建站公司还是SEO公司？",
+      "description": "外贸网站在国内打开正常，欧美客户访问却要等很久，遇到这种情况，企业往往不知道该找建站公司，还是找SEO公司处理。实际上，外贸网站打开速度慢，可能与服务器、跨境网络、页面资源和网站代码有关。不同问题对应的处理方式并不一样。建议先通过海外访问测试定位问题，再根据具体原因确定由谁执行优化，而不是一开始就认定某一方负",
+      "category": "SEO",
+      "published_at": "2026-12-22T08:40:02Z",
+      "file": "pages/website-slow-overseas-should-you-hire-a-web-development-or-seo-company.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/8fae42c5b312bbfd152da851.webp",
+          "sha256": "8fae42c5b312bbfd152da85124965b04eda3a54d339e15e6c822801b88508488",
+          "bytes": 44370
+        },
+        {
+          "file": "assets/images/imported/ljglobal/3d37c9a7b85f73c99bba3b9f.webp",
+          "sha256": "3d37c9a7b85f73c99bba3b9f4cd48bbb38caf236d3a95a2e0b7dc61ba265c5f3",
+          "bytes": 41476
+        }
+      ],
+      "imported_at": "2026-12-25T10:41:43.183930Z",
+      "content_sha256": "a7182885861510877fb9184b8fb96fcce9eeb3ade9b84de0805f8d47ff413b8d"
     }
   }
 }
