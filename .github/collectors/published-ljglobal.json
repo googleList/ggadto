@@ -2074,6 +2074,60 @@
       ],
       "imported_at": "2026-12-25T10:41:43.183930Z",
       "content_sha256": "a7182885861510877fb9184b8fb96fcce9eeb3ade9b84de0805f8d47ff413b8d"
+    },
+    "476d544f97a38a5428fb9fb6322975666b73bdf669eb44e6d9c0ca9af2af2fca": {
+      "id": "476d544f97a38a5428fb9fb6322975666b73bdf669eb44e6d9c0ca9af2af2fca",
+      "source_url": "https://www.ljglobal.cn/english-website-content-for-export-businesses-write-in-house-or-hire-a-professional-agency/",
+      "title": "外贸网站英文内容：企业自己写还是找专业公司？",
+      "description": "外贸企业建设英文官网时，内容撰写往往是一个容易被忽视的环节。产品资料由企业内部整理，还是交给专业团队统一策划？如果完全依靠业务人员，可能面临英文表达不够专业、页面结构不合理等问题；如果全部交给外部团队，又容易出现产品理解偏差。因此，英文网站内容建设更需要企业产品经验与专业内容能力相结合。 英文内容：不只是把中",
+      "category": "资讯",
+      "published_at": "2026-12-28T07:16:17Z",
+      "file": "pages/english-website-content-for-export-businesses-write-in-house-or-hire-a-professional-agency.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/c673c6e6abd483ee16b97a29.webp",
+          "sha256": "c673c6e6abd483ee16b97a2954ff0688c8a0dc8832ebcf28ebc84776ded588de",
+          "bytes": 45094
+        }
+      ],
+      "imported_at": "2026-12-28T11:41:12.902996Z",
+      "content_sha256": "84efe1e9f6d0ab366db890804e193e31785608b9d45a88af7849b5e24376c5f1"
+    },
+    "9428385ee49eef090dcd0616d79f41fc1f2423c27f808f17c88cdb7313859c39": {
+      "id": "9428385ee49eef090dcd0616d79f41fc1f2423c27f808f17c88cdb7313859c39",
+      "source_url": "https://www.ljglobal.cn/multilingual-website-strategy-should-export-businesses-start-with-english-or-multiple-languages/",
+      "title": "外贸网站多语言规划：先做英文版还是多个语言版本？",
+      "description": "很多外贸企业在建站初期，经常会纠结一个问题：那就是先做英文版，还是一劳永逸一次上线英语、德语、西班牙语、法语等多个版本？其实简单来说，多语言网站并不是语种越多越好。如果产品页面不完整、翻译缺少专业审校，或者后期没人同步更新，语言版本增加反而会带来维护负担。所以外贸网站多语言规划，应该先确定目标市场，再安排语言",
+      "category": "资讯",
+      "published_at": "2026-12-28T04:10:16Z",
+      "file": "pages/multilingual-website-strategy-should-export-businesses-start-with-english-or-multiple-languages.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/57eb851598678ec9e0c61318.webp",
+          "sha256": "57eb851598678ec9e0c61318a0077f7df4e5621a3167451d3374d919ca8201e0",
+          "bytes": 183626
+        }
+      ],
+      "imported_at": "2026-12-28T11:41:12.902996Z",
+      "content_sha256": "18585871cb80b1933b9e68c6be0551a8f5252b31ca2bfd2f724ac7fca75de51d"
+    },
+    "9551bc2b672d1f816f9de3c8b7c5143dcd8554b477155f4d2577f46cf73f703a": {
+      "id": "9551bc2b672d1f816f9de3c8b7c5143dcd8554b477155f4d2577f46cf73f703a",
+      "source_url": "https://www.ljglobal.cn/ai-search-optimization-for-industrial-equipment-what-should-product-pages-include/",
+      "title": "外贸工业设备做AI搜索优化：产品页面应该展示什么？",
+      "description": "工业设备采购商评估供应商时，通常不会只看产品名称和宣传图片，还会关注设备用途、技术参数、适用工况、制造能力和质量控制。因此，外贸工业设备做AI搜索优化，也就是大家常说的GEO，不能只是在产品页面增加几个关键词，而是要把采购决策需要的信息整理清楚：参数有单位和适用条件，设备有明确的应用范围，制造能力有资料支撑。",
+      "category": "GEO",
+      "published_at": "2026-12-28T02:04:58Z",
+      "file": "pages/ai-search-optimization-for-industrial-equipment-what-should-product-pages-include.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/eac2e0c18f5cf5187e97c5ca.webp",
+          "sha256": "eac2e0c18f5cf5187e97c5caaa303745752660931c22be46164696db13073b7f",
+          "bytes": 130206
+        }
+      ],
+      "imported_at": "2026-12-28T11:41:12.902996Z",
+      "content_sha256": "f88a6fcba7ca921f7db25127f3d2815f4639b9febb18f32258dfbd3ce2c6a65d"
     }
   }
 }
