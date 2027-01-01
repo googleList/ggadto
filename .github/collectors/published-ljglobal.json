@@ -2128,6 +2128,168 @@
       ],
       "imported_at": "2026-12-28T11:41:12.902996Z",
       "content_sha256": "f88a6fcba7ca921f7db25127f3d2815f4639b9febb18f32258dfbd3ce2c6a65d"
+    },
+    "d432f5bf64ab2f853f8aa417ddb0e09e73f305ff1e366270ee77c91217774f89": {
+      "id": "d432f5bf64ab2f853f8aa417ddb0e09e73f305ff1e366270ee77c91217774f89",
+      "source_url": "https://www.ljglobal.cn/how-to-qualify-b2b-website-leads-customer-profile-and-purchase-intent/",
+      "title": "外贸网站有效询盘如何判断？从客户资质到采购意向分析？",
+      "description": "外贸网站每月有几十条表单提交，销售却反馈真正能推进的客户没几条，这种情况并不少见。问题可能不在表单数量，而在于没有区分普通提交、可联系线索和有效采购需求。判断外贸网站有效询盘，不能只看客户是否留言或是否要求报价，而要结合客户身份、产品需求、采购计划和销售跟进情况，建立一套营销与销售共同使用的评估标准。 询盘来",
+      "category": "资讯",
+      "published_at": "2026-12-31T08:35:08Z",
+      "file": "pages/how-to-qualify-b2b-website-leads-customer-profile-and-purchase-intent.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/097b53ddda38523e79c8c94a.webp",
+          "sha256": "097b53ddda38523e79c8c94a619d61f55aa7e64a56c64751ee4f427412c1e44e",
+          "bytes": 522938
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "9e0d511bf0d49173ef9198a1f25b443894e97846e524d91a5f3b7327e31c4885"
+    },
+    "16e9d0ca3a14b755f4013de3a19269a021b82730852320db121f555101a60bea": {
+      "id": "16e9d0ca3a14b755f4013de3a19269a021b82730852320db121f555101a60bea",
+      "source_url": "https://www.ljglobal.cn/what-does-basic-seo-include-in-an-export-website-development-project/",
+      "title": "外贸建站公司提供的SEO基础优化包括哪些内容？",
+      "description": "外贸网站建站报价中，经常会出现“包含SEO优化”这一项，但企业和建站公司对它的理解可能不同。企业希望网站上线后能获得搜索流量，建站公司提供的则可能是页面标题设置、URL规划和基础索引配置。因此，核对外贸建站SEO基础优化，不能只看报价单上有没有“SEO”三个字，而要确认具体配置了什么、如何验收，以及后续哪些工",
+      "category": "SEO",
+      "published_at": "2026-12-31T03:29:18Z",
+      "file": "pages/what-does-basic-seo-include-in-an-export-website-development-project.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/2bcf923ad349be6ab4b4a458.webp",
+          "sha256": "2bcf923ad349be6ab4b4a45872e2a21318b267b23445dff8d05a650b9fecd354",
+          "bytes": 162650
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "56a7ea6adf2c5c1eaf4f0a98a86a4ae56eb90be62edc446000240174bd7be6ec"
+    },
+    "30b04b2fa09acd8e907e300f9c4bd513017f037a7c7c97b935338208a93c4779": {
+      "id": "30b04b2fa09acd8e907e300f9c4bd513017f037a7c7c97b935338208a93c4779",
+      "source_url": "https://www.ljglobal.cn/ai-brand-recommendations-in-search-how-exporters-can-improve-brand-visibility/",
+      "title": "AI搜索中的品牌推荐：外贸企业如何提升品牌可见度？",
+      "description": "拿我想找一家中国的工业设备供应商去问AI搜索工具，回答里出现了其他企业，却没有自己的品牌。为什么会这样？对于外贸企业来说，AI搜索中的品牌推荐并不是简单地把企业名单排列出来。用户提出问题后，平台需要理解采购需求，并组织相关信息生成回答。企业能否被提及，可能与品牌身份是否清晰、产品信息是否完整、公开资料能否相互",
+      "category": "GEO",
+      "published_at": "2026-12-31T01:26:02Z",
+      "file": "pages/ai-brand-recommendations-in-search-how-exporters-can-improve-brand-visibility.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/f5f90acbccf364612a013709.webp",
+          "sha256": "f5f90acbccf364612a0137099594c87377d932808eb7d54c45837e5a695b93ed",
+          "bytes": 883016
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "174e872acdfb64f0dfa5d93c453a4734f1e2697b5e90cd112b3457a4de82c159"
+    },
+    "ca40046d88a4077fedef44f6448c2fb3b60d0030037d526478493939df327e30": {
+      "id": "ca40046d88a4077fedef44f6448c2fb3b60d0030037d526478493939df327e30",
+      "source_url": "https://www.ljglobal.cn/google-indexing-checklist-for-new-websites-how-to-check-your-export-website/",
+      "title": "外贸网站上线后，如何检查是否具备Google收录基础？",
+      "description": "外贸网站刚上线，隔天用品牌名搜索不到，不一定是网站出了问题。Google发现页面、抓取页面、将页面编入索引和获得搜索排名，是不同的环节。外贸网站Google收录检查，重点是确认网站能否正常访问、Google能否抓取重要页面，以及页面是否具备被索引的基础条件。建议新站上线后按以下清单逐项核对，先排除技术障碍，再",
+      "category": "SEO",
+      "published_at": "2026-12-30T05:28:24Z",
+      "file": "pages/google-indexing-checklist-for-new-websites-how-to-check-your-export-website.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/a2c509d465ccb9710773e376.webp",
+          "sha256": "a2c509d465ccb9710773e37608672c2a7417bb8c09e3de71a32b5e76706c2d13",
+          "bytes": 59682
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "a2c6ef0aa81174a88364140afb903e0bac64efe2d5f7d0309c35caef4d1bce18"
+    },
+    "fd0b22906fe531d48c1475054ca9ccfd07176ce56f8b7507fc44e688fb8d1390": {
+      "id": "fd0b22906fe531d48c1475054ca9ccfd07176ce56f8b7507fc44e688fb8d1390",
+      "source_url": "https://www.ljglobal.cn/geo-optimization-for-export-websites-how-to-write-company-and-product-content/",
+      "title": "外贸网站GEO优化：企业信息和产品内容应该怎么写？",
+      "description": "不少外贸企业做网站，企业介绍写的是“专业制造商、品质可靠、服务全球”，产品页则放几张图片和基础参数。传统SEO关注页面在搜索中的可发现性和相关性，GEO则进一步关注企业信息能否被AI系统识别、理解和引用。两者有交集，但优化目标和评估方式并不完全相同。买家向AI询问供应商、产品用途或技术方案时，企业官网能否提供",
+      "category": "GEO",
+      "published_at": "2026-12-30T03:23:00Z",
+      "file": "pages/geo-optimization-for-export-websites-how-to-write-company-and-product-content.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/5494d55849d44460d41d18d8.webp",
+          "sha256": "5494d55849d44460d41d18d8428165818de3dfafcbdb23c3ce23b576c138239c",
+          "bytes": 111044
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "be907b56aa8dc7e543ea3d15fef899272c311b78c9d96f7541add15ee8a2ea92"
+    },
+    "369c020beb66e3b4a1e6ed94fd00578f5726ecffba61f4ae5655e10f40dc32dd": {
+      "id": "369c020beb66e3b4a1e6ed94fd00578f5726ecffba61f4ae5655e10f40dc32dd",
+      "source_url": "https://www.ljglobal.cn/ga4-form-tracking-for-export-websites-how-to-track-inquiry-submissions/",
+      "title": "外贸网站GA4安装：如何追踪客户询盘表单提交？",
+      "description": "外贸网站上线后，GA4后台能看到访问量，却不一定知道客户从哪个产品页进入、有没有点击询盘按钮，以及表单是否真正提交成功。做外贸网站GA4安装和询盘追踪，关键不是把代码放进网站，而是建立一套可验证的数据流程。页面浏览代表访客来过，按钮点击代表用户有行动，表单提交成功才是需要重点统计的转化行为。GA4负责接收和分",
+      "category": "资讯",
+      "published_at": "2026-12-30T01:20:26Z",
+      "file": "pages/ga4-form-tracking-for-export-websites-how-to-track-inquiry-submissions.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/39d4a3b5f2bcb28373643c15.webp",
+          "sha256": "39d4a3b5f2bcb28373643c152f4798d541bcc0aa8dc08d111d71553f967a471a",
+          "bytes": 280340
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "2c0fce450ee8bae39e76c42e7d05482d0f16802784e30ba3e413b00c1d1ffa53"
+    },
+    "3c532c8c2e086ba78dcaf0f4558c4b22bc810313f34ddf1d1695a15a4e807c58": {
+      "id": "3c532c8c2e086ba78dcaf0f4558c4b22bc810313f34ddf1d1695a15a4e807c58",
+      "source_url": "https://www.ljglobal.cn/overseas-ai-search-optimization-how-export-businesses-can-improve-brand-visibility/",
+      "title": "海外AI搜索优化怎么做？外贸企业如何提升品牌信息可见度？",
+      "description": "海外AI搜索正在改变海外采购商获取供应商信息的方式。过去，采购商通常通过Google搜索产品关键词，进入企业官网对比供应商；现在，他们也可能直接向ChatGPT、Gemini或Perplexity提问，了解某类产品有哪些可靠制造商、不同供应商有什么技术优势，以及如何选择合适的合作伙伴。这意味着，外贸企业不仅需",
+      "category": "GEO",
+      "published_at": "2026-12-29T09:31:43Z",
+      "file": "pages/overseas-ai-search-optimization-how-export-businesses-can-improve-brand-visibility.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/e2e159286f8435600c16ecf4.webp",
+          "sha256": "e2e159286f8435600c16ecf4672d330adebeefccc78ef33b9ff2fd833549c38c",
+          "bytes": 18012
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "1592de7bb4cb7c81e532406e8036a339b01a25c6edecafcccffb019dc8bfeac1"
+    },
+    "dbf852f975afe8f075090ae5deb3eee05173457f7057a595f8aeb2e8d146be7e": {
+      "id": "dbf852f975afe8f075090ae5deb3eee05173457f7057a595f8aeb2e8d146be7e",
+      "source_url": "https://www.ljglobal.cn/b2b-website-inquiry-forms-which-fields-should-be-required/",
+      "title": "外贸网站询盘表单如何设置？哪些字段需要必填？",
+      "description": "表单只留邮箱，销售收到询盘后还得追问产品和需求；把所有业务问题都放进去，又容易让客户填到一半退出。外贸网站询盘表单设计，难点不在字段越多越好，而是如何用尽量少的必填信息，帮助销售识别客户需求并及时回复。对于B2B网站，建议先区分必填字段和可选字段，再根据产品类型、采购流程和定制复杂度调整表单。客户填写方便，销",
+      "category": "资讯",
+      "published_at": "2026-12-29T06:19:55Z",
+      "file": "pages/b2b-website-inquiry-forms-which-fields-should-be-required.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/a22f044f524f9004e847bf6f.webp",
+          "sha256": "a22f044f524f9004e847bf6fcc5a08739100feee8b7ea33cfbe625553ce94875",
+          "bytes": 20916
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "6a080ecf29ad2944462c4f9927d732032b7eaed3e243b5a4b60c4e72334b93c7"
+    },
+    "27139e9edce623cc37f844064ea0365a852d9df235387fc875f1820d580c75d5": {
+      "id": "27139e9edce623cc37f844064ea0365a852d9df235387fc875f1820d580c75d5",
+      "source_url": "https://www.ljglobal.cn/b2b-product-page-optimization-how-to-turn-website-traffic-into-inquiries/",
+      "title": "外贸网站产品页优化：有访问却没有询盘，应该改什么？",
+      "description": "外贸网站产品页有访问，却一直没有询盘，不一定是流量不精准，也可能是买家看完页面，仍然无法判断产品是否符合需求、企业能否稳定供货，或者不知道下一步该咨询什么。做外贸网站产品页优化，建议先从采购商的决策过程入手：产品是否对得上需求、参数能否用于比对、应用条件是否明确、质量和供货信息是否可信，最后再检查询盘入口是否",
+      "category": "资讯",
+      "published_at": "2026-12-29T01:16:42Z",
+      "file": "pages/b2b-product-page-optimization-how-to-turn-website-traffic-into-inquiries.html",
+      "images": [
+        {
+          "file": "assets/images/imported/ljglobal/505fde7d1b7959433f819309.webp",
+          "sha256": "505fde7d1b7959433f8193092c010ac696419963944304d3ac6fdcccc268e54f",
+          "bytes": 119906
+        }
+      ],
+      "imported_at": "2027-01-01T11:14:17.664851Z",
+      "content_sha256": "56537984805957c53ac26a8609a13f315009cc3221dc974c3e3b96908067e45c"
     }
   }
 }
